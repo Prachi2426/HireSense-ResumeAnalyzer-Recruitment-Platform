@@ -135,6 +135,7 @@ npm install
   ![CodeZero Dependency Graph](screenshots/codezero_graph.png)
 * *CodeZero Planned Mode & Automated Integration Tests:*
   ![CodeZero Tasks and Tests](screenshots/codezero_tasks.png)
+* Full CodeZero (Code0) Session Logs & Screenshots:* View all captured workflow screenshots in the [screenshots/](./screenshots) folder.
 
 ---
 
